@@ -69,7 +69,10 @@
    "https://www.auchan.fr/pokemon-pokemon-eb10-pack-3-boosters/pr-C1546479": null,
    "https://www.auchan.fr/pokemon-coffret-cartes-pokemon-collection-electhor-ex-151/pr-C1771795": null,
    "https://www.auchan.fr/pokemon-coffret-amphinobi-ex-collection-ultra-premium-ecarlate-et-violet/pr-C1820604": null,
-   "https://www.auchan.fr/pokemon-cartes-a-collectionner-pokemon-buio-pesto-3-pack-blister/pr-a2707b80-bc5d-4460-86a8-7f3f2173b38e": null
+   "https://www.auchan.fr/pokemon-cartes-a-collectionner-pokemon-buio-pesto-3-pack-blister/pr-a2707b80-bc5d-4460-86a8-7f3f2173b38e": null,
+   "https://www.auchan.fr/pokemon-collection-d-affiches-pokemon-tcg-30th-celebration/pr-fd62d834-de53-4799-b527-f54ffc131651": null,
+   "https://www.auchan.fr/pokemon-collection-de-cartes-pokemon-first-partner-illustrations-series-2/pr-c7189fda-ad96-4111-9635-24db51be23be": null,
+   "https://www.auchan.fr/pokemon-blister-de-cartes-a-collectionner-pitch-black-3-boosters/pr-24b60344-7fec-45d0-aa51-a2a19fb219f9": null
   },
   "https://www.auchan.fr/recherche?text=one+piece+carte": {
    "__init__": true,
@@ -137,7 +140,9 @@
    "https://www.lagranderecre.fr/jeux-de-societe/cartes-a-collectionner/-6-boosters-pokemon-30e-anniversaire.html": null,
    "https://www.lagranderecre.fr/jeux-de-societe/cartes-a-collectionner/pack-2-boosters-pokemon-chaos-ascendant-et-nuit-noire-3-cartes-promos.html": null,
    "https://www.lagranderecre.fr/jeux-de-societe/cartes-a-collectionner/booster-pokemon-mega-evolution-chaos-ascendant.html": null,
-   "https://www.lagranderecre.fr/boutiques/asmodee.html": null
+   "https://www.lagranderecre.fr/boutiques/asmodee.html": null,
+   "https://www.lagranderecre.fr/jeux-de-societe/cartes-a-collectionner/booster-one-piece-la-domination-de-dieu.html": null,
+   "https://www.lagranderecre.fr/jeux-de-societe/cartes-a-collectionner/double-pack-one-piece-la-domination-de-dieu.html": null
   },
   "https://www.play-in.com/fr/gamme/3/pokemon": {
    "https://www.play-in.com/fr/produit/670423/booster-pokemon-30-ans-30th-celebration-m6a-cn": null,
@@ -197,7 +202,7 @@
    "https://www.play-in.com/fr/produit/685639/booster-one-piece-tcg-la-domination-de-dieu-op-18-fr": false,
    "https://www.play-in.com/fr/produit/685643/double-pack-set-one-piece-tcg-13-la-domination-de-dieu-op-18-en": true,
    "https://www.play-in.com/fr/produit/685641/booster-one-piece-tcg-la-domination-de-dieu-op-18-en": true,
-   "https://www.play-in.com/fr/produit/685640/display-de-24-boosters-one-piece-tcg-la-domination-de-dieu-op-18-en": true
+   "https://www.play-in.com/fr/produit/685640/display-de-24-boosters-one-piece-tcg-la-domination-de-dieu-op-18-en": false
   }
  },
  "resale_cache": {}
