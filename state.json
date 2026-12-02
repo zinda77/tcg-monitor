@@ -72,7 +72,8 @@
    "https://www.auchan.fr/pokemon-cartes-a-collectionner-pokemon-buio-pesto-3-pack-blister/pr-a2707b80-bc5d-4460-86a8-7f3f2173b38e": null,
    "https://www.auchan.fr/pokemon-collection-d-affiches-pokemon-tcg-30th-celebration/pr-fd62d834-de53-4799-b527-f54ffc131651": null,
    "https://www.auchan.fr/pokemon-collection-de-cartes-pokemon-first-partner-illustrations-series-2/pr-c7189fda-ad96-4111-9635-24db51be23be": null,
-   "https://www.auchan.fr/pokemon-blister-de-cartes-a-collectionner-pitch-black-3-boosters/pr-24b60344-7fec-45d0-aa51-a2a19fb219f9": null
+   "https://www.auchan.fr/pokemon-blister-de-cartes-a-collectionner-pitch-black-3-boosters/pr-24b60344-7fec-45d0-aa51-a2a19fb219f9": null,
+   "https://www.auchan.fr/pokemon-paquet-de-cartes-a-collectionner-pokemon-heroes-transcendants-6-pack/pr-ec70b21c-5969-45ae-9bd1-09b957dc2c8d": null
   },
   "https://www.auchan.fr/recherche?text=one+piece+carte": {
    "__init__": true,
@@ -128,7 +129,8 @@
    "https://www.e.leclerc/fp/one-piece-op13-booster-display-24-fr-4582769865589?offerId=253514033": null,
    "https://www.e.leclerc/fp/one-piece-jcc-starter-deck-the-seven-warlords-st03-x6-en-12-22-0811039038427?offerId=254950518": null,
    "https://www.e.leclerc/fp/one-piece-jcc-starter-deck-film-edition-st05-x6-en-20-01-0811039038953?offerId=255100040": null,
-   "https://www.e.leclerc/fp/one-piece-starter-deck-22-4582769894619?offerId=245243230": null
+   "https://www.e.leclerc/fp/one-piece-starter-deck-22-4582769894619?offerId=245243230": null,
+   "https://www.e.leclerc/fp/one-piece-op11-booster-double-pack-8-fr-4582769796418": null
   },
   "https://www.lagranderecre.fr/cartes-a-collectionner/": {
    "https://www.lagranderecre.fr/jeux-de-societe/cartes-a-collectionner/one-piece-devil-fruit-collection-vol-3-coffret-fruit-du-bistouri.html": null,
@@ -202,7 +204,7 @@
    "https://www.play-in.com/fr/produit/685639/booster-one-piece-tcg-la-domination-de-dieu-op-18-fr": false,
    "https://www.play-in.com/fr/produit/685643/double-pack-set-one-piece-tcg-13-la-domination-de-dieu-op-18-en": true,
    "https://www.play-in.com/fr/produit/685641/booster-one-piece-tcg-la-domination-de-dieu-op-18-en": true,
-   "https://www.play-in.com/fr/produit/685640/display-de-24-boosters-one-piece-tcg-la-domination-de-dieu-op-18-en": false
+   "https://www.play-in.com/fr/produit/685640/display-de-24-boosters-one-piece-tcg-la-domination-de-dieu-op-18-en": true
   }
  },
  "resale_cache": {}
